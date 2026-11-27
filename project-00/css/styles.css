@@ -163,6 +163,7 @@
 
      flex-direction: row;
      min-height: 600px;
+     background-color: white;
  }
 
  .about__item {
@@ -199,3 +200,87 @@
      width: 80%;
      height: auto;
  }
+
+ .pricing__plan {
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     height: 100px;
+ }
+
+ .pricing__plan h2 {
+     font-weight: 200;
+     font-size: 30px;
+ }
+
+ .pricing__plan p {
+     margin-top: 10px;
+     font-size: 14px;
+ }
+
+ .pricing__items {
+     display: flex;
+     min-height: 500px;
+     justify-content: center;
+     align-items: center;
+     gap: 20px;
+
+ }
+
+ .pricing__item {
+     display: flex;
+     outline: 1px solid orange;
+     width: 250px;
+     height: 350px;
+     flex-direction: column;
+     justify-content: flex-start;
+     align-items: center;
+     transition: box-shadow 0.3s ease;
+     
+     
+
+ }
+
+ .pricing__item h3 {
+     margin-top: 50px;
+     font-size: 20px;
+     font-weight: 200;
+ }
+
+ .pricing__item h3+p {
+     margin-top: 10px;
+     font-size: 40px;
+     font-weight: 700;
+ }
+
+ .pricing__item h3+p+p{
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 10px;
+ }
+
+ .pricing__item p {
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    width: 180px;
+    margin-top: 20px;
+ }
+
+ .pricing__button {
+    background-color: rgb(11, 187, 224);
+    color: white;
+    width: 140px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    margin-top: auto;
+    margin-bottom: 30px;
+ }
+
+ .pricing__item:hover {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.20);
+    border-radius: 4px;
+ }
+
