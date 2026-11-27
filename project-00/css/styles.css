@@ -11,7 +11,6 @@
  }
 
  .main-container {
-     outline: 1px solid green;
      width: 100%;
      display: flex;
      outline-offset: -2px;
@@ -20,8 +19,6 @@
  }
 
  .container {
-     outline: 1px solid blue;
-     outline-offset: -2px;
      max-width: 1150px;
      width: 100%;
 
@@ -230,15 +227,14 @@
 
  .pricing__item {
      display: flex;
-     outline: 1px solid orange;
      width: 250px;
      height: 350px;
      flex-direction: column;
      justify-content: flex-start;
      align-items: center;
      transition: box-shadow 0.3s ease;
-     
-     
+
+
 
  }
 
@@ -254,45 +250,45 @@
      font-weight: 700;
  }
 
- .pricing__item h3+p+p{
-    font-size: 12px;
-    font-weight: 500;
-    margin-top: 10px;
+ .pricing__item h3+p+p {
+     font-size: 12px;
+     font-weight: 500;
+     margin-top: 10px;
  }
 
  .pricing__item p {
-    font-size: 15px;
-    font-weight: 600;
-    text-align: center;
-    width: 180px;
-    margin-top: 20px;
+     font-size: 15px;
+     font-weight: 600;
+     text-align: center;
+     width: 180px;
+     margin-top: 20px;
  }
 
  .pricing__button {
-    background-color: rgb(11, 187, 224);
-    color: white;
-    width: 140px;
-    height: 40px;
-    border-radius: 10px;
-    border: none;
-    margin-top: auto;
-    margin-bottom: 30px;
+     background-color: rgb(11, 187, 224);
+     color: white;
+     width: 140px;
+     height: 40px;
+     border-radius: 10px;
+     border: none;
+     margin-top: auto;
+     margin-bottom: 30px;
  }
 
  .pricing__item:hover {
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.20);
-    border-radius: 4px;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.20);
+     border-radius: 4px;
  }
 
  .team__header {
-    height: 80px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+     height: 80px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
  }
 
  .team__header h2 {
-    font-weight: 200;
+     font-weight: 200;
      font-size: 30px;
  }
 
@@ -305,38 +301,55 @@
  }
 
  .the-team__item {
-    display: flex;
-     outline: 1px solid orange;
+     display: flex;
      width: 250px;
      height: 350px;
      flex-direction: column;
      justify-content: flex-start;
      align-items: center;
  }
-.the-team__image {
-    margin-top: 30px;
-}
 
-.the-team__item .the-team__image+p {
-    margin-top: 30px;
+ .the-team__image {
+     margin-top: 30px;
+ }
+
+ .the-team__item .the-team__image+p {
+     margin-top: 30px;
      font-size: 20px;
      font-weight: 200;
-}
+ }
 
-.the-team__item p:nth-of-type(2) {
-    margin-top: 10px;
-}
+ .the-team__item p:nth-of-type(2) {
+     margin-top: 10px;
+ }
 
-.the-team__item p:nth-of-type(3) {
-    margin-top: 10px;
-    font-size: 12px;
-}
+ .the-team__item p:nth-of-type(3) {
+     margin-top: 10px;
+     font-size: 12px;
+ }
 
-.the-team__socials {
-display: flex;
-justify-content: center;
-align-items: center;
-margin-top: 10px;
-gap: 10px;
-}
+ .the-team__socials {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin-top: 10px;
+     gap: 10px;
+ }
 
+ .main-container--dark-gray {
+     background-color: rgb(75, 74, 74);
+ }
+
+ .footer {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: row;
+     gap: 10px;
+     height: 60px;
+ }
+
+ .footer p {
+     color: white;
+     font-size: 12px;
+ }
